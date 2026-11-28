@@ -1,6 +1,6 @@
 {
   "converter_version": "V1.3.0",
-  "upstream_build": "2026-11-27T15:08:42.488Z",
+  "upstream_build": "2026-11-28T14:14:35.065Z",
   "upstream_url": "https://ruleset.skk.moe",
   "source_files": [
     {
@@ -17,9 +17,9 @@
     },
     {
       "source": "List/domainset/download.conf",
-      "bytes": 45616,
-      "sha256": "428058518e394fdf4d2db5f575760454ffc332fd5719b970f7d3751a6a3b00bd",
-      "upstream_content_hash": "c3Bz5Ki1DGPysYRdE6nnNhUgBJpMBYURB3va5UOvB-w"
+      "bytes": 45683,
+      "sha256": "6f3447f7336729c8b50327b227d6ad20a17179ab2b98881fd595427a985a748c",
+      "upstream_content_hash": "0JD2_ZMip6fU_HUu8Lz99OPLNRhajY_dSGJGB_g2mBw"
     },
     {
       "source": "List/domainset/game-download.conf",
@@ -35,21 +35,21 @@
     },
     {
       "source": "List/domainset/reject.conf",
-      "bytes": 3302455,
-      "sha256": "28bc54dd3af74c5f9e1f96d241e9b06809d526cb51d23805ce8956044e55f4df",
-      "upstream_content_hash": "ggc3XVDG9RUzb3wbLy0anAb5fomjkW2CmPuZ1HU5YE8"
+      "bytes": 3306514,
+      "sha256": "a42f905bf55d5621b2ffc1319e8fa7ee769cacbaaa742e9896f6b6c4dc34ca05",
+      "upstream_content_hash": "C0nJ8_aHSLQjj9wrZSt1QdcqRa7-VH04K6QgVs7D-rY"
     },
     {
       "source": "List/domainset/reject_extra.conf",
-      "bytes": 1815754,
-      "sha256": "a7b3df8724298988bba207c05bdb33a89fd36ccddac21134fcf64899a6df1583",
-      "upstream_content_hash": "_cv9KlIxwW5bebdQXNTcKoSVDxxxc3zDiRETDuDk8RA"
+      "bytes": 1820444,
+      "sha256": "01a8f396ea5a7b0e3faa111897cf235241a9f1cbd46eb143532140776dda705f",
+      "upstream_content_hash": "t4O_LKcI8M8Cc_Mw9o8igeQm1Bq3HAO1a0BGvAa3kjo"
     },
     {
       "source": "List/domainset/reject_phishing.conf",
-      "bytes": 3142278,
-      "sha256": "fbd5a8c4c265c7e27036bf01682d7d3eb8f69136c2408c104b4ad596eb7d72d0",
-      "upstream_content_hash": "aCh9BpxbSXURltKUgbm5aD4xHTHkTgyrcA6NiAdcoNo"
+      "bytes": 3139540,
+      "sha256": "01169a7fcfcc2dcea1bcda44c6cd56e2026529b739077320a02042d9265fa01f",
+      "upstream_content_hash": "DIo2tt6kGP0c6J8Tzx5BYJ8lQEO5ymB_bBekZruvRm0"
     },
     {
       "source": "List/domainset/reject_sukka.conf",
@@ -59,9 +59,9 @@
     },
     {
       "source": "List/domainset/speedtest.conf",
-      "bytes": 90423,
-      "sha256": "5a77cfef3496d78df3a85b14083463c0bc23f0d6b24ea48d8588115a1b62db10",
-      "upstream_content_hash": "2wN0hh7O_FFnhIu1GhzEZqEGvsMm6Q2VXD5iimCAYws"
+      "bytes": 90556,
+      "sha256": "8e0e1758dee733f50bb107705b9171cbfabcc2f4869c9fbdfea5c6f3c82e3546",
+      "upstream_content_hash": "Qsr5WYWzZhNfpFM8iPX5xW7MQjnVLDyGtsiDm50vlfc"
     },
     {
       "source": "List/ip/ai.conf",
@@ -89,9 +89,9 @@
     },
     {
       "source": "List/ip/china_ip_ipv6.conf",
-      "bytes": 89075,
-      "sha256": "6d5a29a5c23e2c3c56b76a32083122aeb0dae895c10033ab5f5e77ebe6aaf3bf",
-      "upstream_content_hash": "pIt0Jsh6ZEb7R9U165SVHzasX5x9Gi6xbzdpKUy5t2g"
+      "bytes": 89131,
+      "sha256": "270e5ffd30398f9cc12b66ec67c71694506502acadfcc68d10a912091024a39f",
+      "upstream_content_hash": "DB8RlHr1tqFFwj3JB5_djqekGEfdGeZywSBBgbZ6yXM"
     },
     {
       "source": "List/ip/domestic.conf",
@@ -119,9 +119,9 @@
     },
     {
       "source": "List/ip/reject.conf",
-      "bytes": 22267,
-      "sha256": "c7c9d8002026c4df1d026cd935eb096198d7bb7f3df29f30d4054ff4f6a70640",
-      "upstream_content_hash": "yH5zoSohGFstk1G2_ABkVApblw0MCPZBkmF6pJ1kK3Y"
+      "bytes": 22242,
+      "sha256": "c0c39d84c312b0b6278ff38ef163bcc1b70c9841dfdd8375fcc0bb1b906025a2",
+      "upstream_content_hash": "X3GHs8axF4ZOY49ZxXgr--T3Go4TBuek04oCOjx5IAo"
     },
     {
       "source": "List/ip/stream.conf",

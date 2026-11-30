@@ -2,6 +2,9 @@
 # Source: https://ruleset.skk.moe/List/non_ip/reject-url-regex.conf
 # Upstream license: AGPL-3.0
 
+domain_set:
+  - "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+
 url_regex_set:
   - "^https?://premiumyva\\.appspot\\.com/vmclickstoadvertisersite"
   - "^https?://service\\.4gtv\\.tv/4gtv/Data/(GetAD|ADLog)"

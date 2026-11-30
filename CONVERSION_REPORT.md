@@ -8,42 +8,42 @@ Upstream: https://ruleset.skk.moe/
 
 | Item | Count |
 |---|---:|
-| Generated Egern rulesets | 64 |
-| Clean source rules | 404986 |
-| Removed Sukka markers | 67 |
-| Removed duplicate rules | 0 |
+| Generated Egern rulesets | 73 |
+| Clean source rules | 408076 |
+| Removed Sukka markers | 3 |
+| Removed duplicate rules | 1 |
 | Covered domain suffixes removed | 0 |
-| Covered exact domains removed | 0 |
+| Covered exact domains removed | 1 |
 | IPv4 CIDR networks compressed | 0 |
 | IPv6 CIDR networks compressed | 2 |
-| Conversion coverage | 99.9682% |
+| Conversion coverage | 99.9684% |
 | no_resolve rulesets | 13 |
 | Mixed no_resolve source files | 2 |
-| Strict semantic companion files | 4 |
+| Strict semantic companion files | 6 |
 | Deprecated source files | 3 |
-| Empty source files | 7 |
+| Empty source files | 0 |
 | Unsupported source rules | 129 |
 | Invalid source rules | 0 |
-| iOS Lite rulesets | 60 |
-| iOS Lite total rules | 24060 |
+| iOS Lite rulesets | 69 |
+| iOS Lite total rules | 24132 |
 | iOS Lite excluded files | 4 |
 
 ## Marker cleanup by category
 
-- `domainset`: 10
-- `ip`: 20
-- `non_ip`: 37
+- `domainset`: 1
+- `ip`: 1
+- `non_ip`: 1
 
 ## Marker cleanup by type
 
-- `domain_marker`: 66
+- `domain_marker`: 2
 - `keyword_marker`: 1
 
 ## iOS Lite output
 
 - `lite/domain`: 6
-- `lite/ip`: 19
-- `lite/non_ip`: 35
+- `lite/ip`: 27
+- `lite/non_ip`: 36
 
 ## iOS Lite excluded rulesets
 
@@ -62,7 +62,7 @@ Upstream: https://ruleset.skk.moe/
 ## Upstream safety guard
 
 - Previous full rulesets: 64
-- Current full rulesets: 64
+- Current full rulesets: 73
 - Ruleset decrease: 0.00%
 - Source rule decrease: 0.00%
 - Manual override: False
@@ -74,12 +74,14 @@ For exact DNS behavior, reference the following companion files
 in the displayed order and assign all of them the same policy:
 
 - Source: `ip/ai.conf`
-  1. `ip/ai.no_resolve.yaml` (442 rules; DNS resolution disabled)
-  2. `ip/ai.resolve.yaml` (1 rules; normal DNS behavior)
+  1. `ip/ai.non_ip.yaml` (domain and other non-IP rules)
+  2. `ip/ai.no_resolve.yaml` (442 rules; DNS resolution disabled)
+  3. `ip/ai.resolve.yaml` (1 rules; normal DNS behavior)
   - Compatibility filename: `ip/ai.yaml`
 - Source: `ip/reject.conf`
-  1. `ip/reject.no_resolve.yaml` (42 rules; DNS resolution disabled)
-  2. `ip/reject.resolve.yaml` (735 rules; normal DNS behavior)
+  1. `ip/reject.non_ip.yaml` (domain and other non-IP rules)
+  2. `ip/reject.no_resolve.yaml` (42 rules; DNS resolution disabled)
+  3. `ip/reject.resolve.yaml` (735 rules; normal DNS behavior)
   - Compatibility filename: `ip/reject.yaml`
 
 ## Rulesets with no_resolve
@@ -100,21 +102,76 @@ in the displayed order and assign all of them the same policy:
 
 ## Active files without a known marker
 
+- `domainset/apple_cdn.conf`
+- `domainset/cdn.conf`
+- `domainset/download.conf`
+- `domainset/game-download.conf`
+- `domainset/icloud_private_relay.conf`
+- `domainset/reject.conf`
+- `domainset/reject_extra.conf`
+- `domainset/reject_phishing.conf`
+- `ip/ai.conf`
+- `ip/apple_services.conf`
+- `ip/cdn.conf`
+- `ip/china_ip.conf`
+- `ip/china_ip_ipv6.conf`
+- `ip/domestic.conf`
+- `ip/download.conf`
+- `ip/lan.conf`
+- `ip/neteasemusic.conf`
+- `ip/reject.conf`
+- `ip/stream.conf`
 - `ip/stream_biliintl.conf`
+- `ip/stream_eu.conf`
+- `ip/stream_hk.conf`
+- `ip/stream_jp.conf`
+- `ip/stream_kr.conf`
+- `ip/stream_tw.conf`
+- `ip/stream_us.conf`
+- `ip/telegram_asn.conf`
+- `ip/teleproto.conf`
+- `non_ip/ai.conf`
+- `non_ip/apple_cn.conf`
+- `non_ip/apple_intelligence.conf`
+- `non_ip/apple_services.conf`
+- `non_ip/cdn.conf`
+- `non_ip/cloudmounter.conf`
+- `non_ip/direct.conf`
+- `non_ip/domestic.conf`
+- `non_ip/domestic_cdn.conf`
+- `non_ip/download.conf`
+- `non_ip/gitlab.conf`
+- `non_ip/global.conf`
+- `non_ip/lan.conf`
+- `non_ip/microsoft.conf`
+- `non_ip/microsoft_cdn.conf`
+- `non_ip/my_direct.conf`
+- `non_ip/my_git.conf`
+- `non_ip/my_plus.conf`
+- `non_ip/my_proxy.conf`
+- `non_ip/my_reject.conf`
+- `non_ip/my_tw.conf`
+- `non_ip/my_us.conf`
+- `non_ip/neteasemusic.conf`
+- `non_ip/reject-drop.conf`
+- `non_ip/reject-no-drop.conf`
+- `non_ip/reject-url-regex.conf`
+- `non_ip/sogouinput.conf`
+- `non_ip/stream.conf`
 - `non_ip/stream_biliintl.conf`
+- `non_ip/stream_eu.conf`
+- `non_ip/stream_hk.conf`
+- `non_ip/stream_jp.conf`
+- `non_ip/stream_kr.conf`
+- `non_ip/stream_tw.conf`
+- `non_ip/stream_us.conf`
+- `non_ip/telegram.conf`
 
 ## Skipped source files
 
 - `DEPRECATED: domainset/reject_sukka.conf`
 - `DEPRECATED: non_ip/apple_cdn.conf`
-- `EMPTY: non_ip/cloudmounter.conf`
 - `DEPRECATED: non_ip/global_plus.conf`
-- `EMPTY: ip/stream_eu.conf`
-- `EMPTY: ip/stream_hk.conf`
-- `EMPTY: ip/stream_jp.conf`
-- `EMPTY: ip/stream_kr.conf`
-- `EMPTY: ip/stream_tw.conf`
-- `EMPTY: ip/stream_us.conf`
 
 ## Unsupported source rules
 
@@ -256,4 +313,23 @@ in the displayed order and assign all of them the same policy:
 
 - `NON_IP_CONTAINS_IP: non_ip/apple_services.conf`
 - `NON_IP_CONTAINS_IP: non_ip/reject.conf`
+- `IP_CONTAINS_DOMAIN: ip/ai.conf`
+- `IP_CONTAINS_DOMAIN: ip/apple_services.conf`
+- `IP_CONTAINS_DOMAIN: ip/cdn.conf`
+- `IP_CONTAINS_DOMAIN: ip/china_ip.conf`
+- `IP_CONTAINS_DOMAIN: ip/china_ip_ipv6.conf`
+- `IP_CONTAINS_DOMAIN: ip/domestic.conf`
+- `IP_CONTAINS_DOMAIN: ip/download.conf`
+- `IP_CONTAINS_DOMAIN: ip/lan.conf`
+- `IP_CONTAINS_DOMAIN: ip/neteasemusic.conf`
+- `IP_CONTAINS_DOMAIN: ip/reject.conf`
+- `IP_CONTAINS_DOMAIN: ip/stream.conf`
 - `IP_CONTAINS_DOMAIN: ip/stream_biliintl.conf`
+- `IP_CONTAINS_DOMAIN: ip/stream_eu.conf`
+- `IP_CONTAINS_DOMAIN: ip/stream_hk.conf`
+- `IP_CONTAINS_DOMAIN: ip/stream_jp.conf`
+- `IP_CONTAINS_DOMAIN: ip/stream_kr.conf`
+- `IP_CONTAINS_DOMAIN: ip/stream_tw.conf`
+- `IP_CONTAINS_DOMAIN: ip/stream_us.conf`
+- `IP_CONTAINS_DOMAIN: ip/telegram_asn.conf`
+- `IP_CONTAINS_DOMAIN: ip/teleproto.conf`

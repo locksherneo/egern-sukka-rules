@@ -2,6 +2,9 @@
 # Source: https://ruleset.skk.moe/List/ip/china_ip_ipv6.conf
 # Upstream license: AGPL-3.0
 
+domain_set:
+  - "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+
 ip_cidr6_set:
   - "2001:250::/30"
   - "2001:254::/33"

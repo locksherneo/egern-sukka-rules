@@ -1,55 +1,55 @@
 {
   "converter_version": "V1.3.0",
-  "upstream_build": "2026-11-29T14:17:46.749Z",
+  "upstream_build": "2026-11-30T16:58:26.039Z",
   "upstream_url": "https://ruleset.skk.moe",
   "source_files": [
     {
       "source": "List/domainset/apple_cdn.conf",
       "bytes": 4628,
-      "sha256": "0c81cbe6af3a1c3befbe973441bb5667caf817a9447fca55022182d015669180",
-      "upstream_content_hash": "pUX5ClynVnEYl9Bkv3QcQDuTNLL3yukqR1X-QKxNNpg"
+      "sha256": "8f3cf3dd85ffd66f0bad07f73bd105ea7f499d5fd2773538beaae399e76a3641",
+      "upstream_content_hash": "hVhKyHodrEv66gVcQDBuONnfIuS7zOH6RGXldH8gE7E"
     },
     {
       "source": "List/domainset/cdn.conf",
       "bytes": 90139,
-      "sha256": "463746d22961990284c5d572bddbb8544211a78a9d1b0c019ce8ce6993b4da15",
-      "upstream_content_hash": "cbzEpISkbHDVxTboK9S7as9iLAAHbyeiXjhcaNuU3mk"
+      "sha256": "2852c74e021a89614594db9dfb07034ef5b9dfb4233083201ad04aa1b2ada48f",
+      "upstream_content_hash": "JtE6SyQAWqQYbIPRMWpbraKVACmFjDisyIDYPB2W-M4"
     },
     {
       "source": "List/domainset/download.conf",
       "bytes": 45683,
-      "sha256": "6f3447f7336729c8b50327b227d6ad20a17179ab2b98881fd595427a985a748c",
-      "upstream_content_hash": "0JD2_ZMip6fU_HUu8Lz99OPLNRhajY_dSGJGB_g2mBw"
+      "sha256": "cd2564032cccd45464096e3bc8086e1d75f06ecd6355af1002c3a5d3879d11eb",
+      "upstream_content_hash": "j-Q8U0Wv8jJ0Y792LYAVO4pgfRJh520z42QJMEZU140"
     },
     {
       "source": "List/domainset/game-download.conf",
       "bytes": 1892,
-      "sha256": "3a31ec975e1d0a1d0ee588c249f3cd84c77943576f8081c682a7170fcc4ccfcd",
-      "upstream_content_hash": "PPeD9HYTsScsNzNZOvasSFGkz1Cx23bip3Gt4LPQPG8"
+      "sha256": "fcb468fdb736d3a053b1d594bac8c8688fe694d177df7996b05c8f9bdfdc9713",
+      "upstream_content_hash": "sGdbGYLdqP85R9cPJZKKkywg26j2992_S8JItEjk7Wc"
     },
     {
       "source": "List/domainset/icloud_private_relay.conf",
       "bytes": 611,
-      "sha256": "118e0ab653e296c8c588c9dbcee303d3ea9692031ec62aa2d9d01980670a53a8",
-      "upstream_content_hash": "wxb1pvki3KlKKm29a-IvXbEgsDB7dfospLGZ7Eyvtdo"
+      "sha256": "39c16f98f7866a2bb1c79703b67fc843484787076cc26aab2fba67843d0cad42",
+      "upstream_content_hash": "l5vhZSJqeMyN8uuEEfHSUmysnJcl4u_kYzt2fAi1hTU"
     },
     {
       "source": "List/domainset/reject.conf",
-      "bytes": 3310215,
-      "sha256": "1f1f96cc4c4468312877caddf1c5d26d380c3402272827600948f8786669902f",
-      "upstream_content_hash": "ga3qz9jkBMiuTwLQ4Mjn3H4z3xP9JIFk_5rJgqjVbq4"
+      "bytes": 3374361,
+      "sha256": "873d52ce1aae76edfee3e24bd5d286f25d6ad630eb6f8293ab146371a8a18f60",
+      "upstream_content_hash": "89CAklV2F1so3J1-dxxKomSJh-BOp5HcGpP3ShLn_WY"
     },
     {
       "source": "List/domainset/reject_extra.conf",
-      "bytes": 1824340,
-      "sha256": "cf5f5fc6d91bcbb3d136fcbbc5373d3e8a94dd18104b0ac836e34537d720f035",
-      "upstream_content_hash": "qodS_krIm1_a3RrYjPd7iEuCkD07yxaYT5JnfaCzh9Q"
+      "bytes": 1828201,
+      "sha256": "bc16043ba41d018ffaa57353bca9076ae72519858123b60aa74ae84929dbe665",
+      "upstream_content_hash": "PpsG97IUk7q5lUsjLhS0RIWvtz5Kv17Xd05OyuzH93s"
     },
     {
       "source": "List/domainset/reject_phishing.conf",
-      "bytes": 3141243,
-      "sha256": "c5f68dc767258e43e4b007ec490bab99775798f29cedcbff8d2771cd97ee2dd3",
-      "upstream_content_hash": "dOvn4kvFplp0UFYNlUlKPzJzXmxIJtuFzler1z6ywDM"
+      "bytes": 3144879,
+      "sha256": "1b0f99039a972082a2b0351b2cea4cd8c7c335cdc48b5aefc15ada6dc1968e3c",
+      "upstream_content_hash": "Zo7CZLkIgmxmWpoqdLsNHSORko-YPdHL3m5bte8W-A0"
     },
     {
       "source": "List/domainset/reject_sukka.conf",
@@ -59,75 +59,75 @@
     },
     {
       "source": "List/domainset/speedtest.conf",
-      "bytes": 90556,
-      "sha256": "8e0e1758dee733f50bb107705b9171cbfabcc2f4869c9fbdfea5c6f3c82e3546",
-      "upstream_content_hash": "Qsr5WYWzZhNfpFM8iPX5xW7MQjnVLDyGtsiDm50vlfc"
+      "bytes": 90595,
+      "sha256": "ce176c75f83b4e5895f7af4e01006ea6600c1cfbf60951e057a983fad29918f2",
+      "upstream_content_hash": "fp4uJPq3UquwuNaJNnA015B0K5OI_Ti7yZ44Lb4h9t8"
     },
     {
       "source": "List/ip/ai.conf",
       "bytes": 16538,
-      "sha256": "28d368841d2d61afd9432644642e015aef87ed47bc60058c3a8fe98e939096ec",
-      "upstream_content_hash": "bgNxuADFvgTTjEYqxKmIYJzjrS7stJB4_eFVv73K9XA"
+      "sha256": "dff2d7e843e10cb1c50760a2fea5b6be39d7dfd0d839ed0d9e0c0754907654f8",
+      "upstream_content_hash": "Xh_OFZSaGvs80tbB3vZ3dzn0d9T32yUvQ-JAJxJu8JE"
     },
     {
       "source": "List/ip/apple_services.conf",
       "bytes": 814,
-      "sha256": "1bd5ce680fc1a4858e44e0b402abe9319181d6486a45d1b9196bfd4b44a5c5b8",
-      "upstream_content_hash": "bRySVapqq4_abI18vFGwj-CEf8gAlZ_NWBHmh4PHnZQ"
+      "sha256": "d0b84d31025e401ae95ad1a3a880f80ad3a38d2f1bc568a8b7f45f33ff92bb87",
+      "upstream_content_hash": "bXVcEgsCqxNEBH0CH5PAW-wYBVk5GMylAYsaHT4BQro"
     },
     {
       "source": "List/ip/cdn.conf",
       "bytes": 571,
-      "sha256": "7d692c7f5b3e2c57f0d79ba47b1d541dd30f2b55fd213a582887828fe305d570",
-      "upstream_content_hash": "am-JrHj1Uc-4IZHIl1HU_gdAcPUK0qeVQPpndcVwmAU"
+      "sha256": "672f68ce05abedf511c6b0c1df061d4c5eda74e84ef82332a13cb617e441acbc",
+      "upstream_content_hash": "glIGq9PpPPCKA7qZ3SJWrVp8x5CyEsuuny9jonnaZ_o"
     },
     {
       "source": "List/ip/china_ip.conf",
       "bytes": 92061,
-      "sha256": "9e2c9200ae14a96b22cde3ecbd2f7cb3ebb4df31886f5e2dc6602a3a41630304",
-      "upstream_content_hash": "eivtSrosJPLzZaPk8Z0eCKyRXQqxu0X5OpNRRuiq8uk"
+      "sha256": "52f6c8ca845316baebd5801aabc42707142200dde218d6985a9e9784a97f8d40",
+      "upstream_content_hash": "9Zj3F0vPJDXy3pT2CK02Fo_pNaUrdkHYpOkldaWezJk"
     },
     {
       "source": "List/ip/china_ip_ipv6.conf",
       "bytes": 88936,
-      "sha256": "4dca348d9d97d27e7048ff286dbafb06e865f79b2f84ed6952459f403e26fa74",
-      "upstream_content_hash": "s1OrF6trVbsmWv0T79SCP0D64NRgIrtEJSVxSwxR6xM"
+      "sha256": "da7333629cf369757d8b6fad14bf49a48aec4541f4e6a3c42557c461de04cf23",
+      "upstream_content_hash": "soS7OZW5gcVnMjxzoAod_orNp6uyEUshcpDc1fnipVI"
     },
     {
       "source": "List/ip/domestic.conf",
       "bytes": 566,
-      "sha256": "99fd01e3b16bb3715dc2a07f5e3c4fde213c2031469256282c55aa7e1ed46494",
-      "upstream_content_hash": "MtVGNUmHRxFWknlTrfbeedjKU1N8e17g1u26PWcFVAU"
+      "sha256": "e15e2f9dfb28db74a41fac84745b1cd726311131d9a54c2b3ff95db0e1110a77",
+      "upstream_content_hash": "bc7gKQc84D8WEt28MZZXYQ9yvlnKIUJ3JnXpt1iuayE"
     },
     {
       "source": "List/ip/download.conf",
       "bytes": 894,
-      "sha256": "649094b68cf54ea2ce890e6f4e4e4540f23c8bb44aa8f18aef61a6d26ddc34ea",
-      "upstream_content_hash": "bmcIA93uRoY23mAYUxG3JYqIyadUFiIm5vlgufsm5Bo"
+      "sha256": "dd1c51d734086b24c3308f689687004d62dec62dee1355f80c50ae7fe9d0cb69",
+      "upstream_content_hash": "Gp6-quOW5Fr-CCd323LMOlZYaMOk7lVXqvNalfPr72I"
     },
     {
       "source": "List/ip/lan.conf",
       "bytes": 693,
-      "sha256": "0866aadd6e3a726914b2db4f001c00a2df739bf7639795b475aef4ab3f676806",
-      "upstream_content_hash": "AcyY1IsPOA4BBFgKlSC14TLEln-zD7bAz8N-cXfvVlg"
+      "sha256": "ffd194e4fc600069f9142e05a760bb39c2d1a51962b16544ca155d7b8e0ef658",
+      "upstream_content_hash": "tAzrAOkPzEHcDJSa4znjZs4buWSE34Ii5iqWoMdR-I0"
     },
     {
       "source": "List/ip/neteasemusic.conf",
       "bytes": 1094,
-      "sha256": "49783e54766c86852c17299e2aa0182e53fa31435e33f5b66a40c4e32705f29c",
-      "upstream_content_hash": "wrKkG7f_hRUDQTxJO-TnebGpuxm3eoV9-MPlcdmwuTc"
+      "sha256": "24e5efe6876a25de125647b3ea799a0561df4fceef881e3c2156f475ceb45064",
+      "upstream_content_hash": "EANdlLdTCKtW7iEwq-A53YvWTujAB4_6LORifAYu37s"
     },
     {
       "source": "List/ip/reject.conf",
       "bytes": 22242,
-      "sha256": "c0c39d84c312b0b6278ff38ef163bcc1b70c9841dfdd8375fcc0bb1b906025a2",
-      "upstream_content_hash": "X3GHs8axF4ZOY49ZxXgr--T3Go4TBuek04oCOjx5IAo"
+      "sha256": "730c9683572a21182701c15c74ea092293c30fd7eecf858abf2547ad9e6b19b7",
+      "upstream_content_hash": "82puZTB4ZzUoaF5SCfvj-RgbLUPz4RpG7uDooyBRRAM"
     },
     {
       "source": "List/ip/stream.conf",
       "bytes": 1869,
-      "sha256": "e99e1e589e7bb2c92f9f68dbfed59e3e1182adfb78eeedb8d74d62b5156dc348",
-      "upstream_content_hash": "5KP69tA3ZiWzJLoVRbQzN3Nl5Aq80EEPLEmrcuKwTEk"
+      "sha256": "1cd4c282a8d98f9e2b496a018cd4562028d926bc1f0565c8a64ad605a601dcd8",
+      "upstream_content_hash": "3NDqPj2bLfD4G1cHprfJZZNgtOfhZ0cCBjmlcPHToWs"
     },
     {
       "source": "List/ip/stream_biliintl.conf",
@@ -138,38 +138,38 @@
     {
       "source": "List/ip/stream_eu.conf",
       "bytes": 454,
-      "sha256": "a68eb796f1b1044f78b15c8782782dfd88bb33454e2cc89c2ce00c56e8b39f88",
-      "upstream_content_hash": "aU5fNVP34N4t8gJGwRh1yk67t7dLb-4SMoM7ZK6bHho"
+      "sha256": "ada9df385dcc759afbb4fa98092616dee5eec2eac55f27218a380ba9ea7bfdcc",
+      "upstream_content_hash": "R66yWbYXzvnS21K4rEdYbFcVATQa0Q82pWOEmiaXvAA"
     },
     {
       "source": "List/ip/stream_hk.conf",
       "bytes": 516,
-      "sha256": "63137a000c89bb5ae5679ff91c14808ca41d6da5c09064f4e29079b8c3bb60a7",
-      "upstream_content_hash": "5nuNWaiYLfrht_8ettsM6eEfnE4HopBtsFQxH1m7YFs"
+      "sha256": "a5dd25cb5bf6f063c216c31f813912134a70b752d24f803ff54a7974414364d3",
+      "upstream_content_hash": "QexSuDI-Ym65TyxrRz6U7RLJ6JG5BV80FLuZSsbVYVw"
     },
     {
       "source": "List/ip/stream_jp.conf",
       "bytes": 515,
-      "sha256": "69b1b205209c2694fcea0eeaa37560999406943aa7e21302d816acbfea55dd13",
-      "upstream_content_hash": "OEZi24wF6VAqylwvcqZwfibqamPn1uV5l2iibG7uKHI"
+      "sha256": "30ce1477c8151051a3fee6356af13b7cb37bd2d9224e197b47452c716fb9178c",
+      "upstream_content_hash": "jLE2QovWz9ifNs_u_PueZFDjzNywBuh24eka6l4xeRs"
     },
     {
       "source": "List/ip/stream_kr.conf",
       "bytes": 451,
-      "sha256": "4af571f5c42708cecbb7fcd2e5a699731b376c4cbf7d01eb726d896fdcb76810",
-      "upstream_content_hash": "qQz7Hca319Jp4y8O88u-IHynBEUfLNOhcP8lvS3h0oQ"
+      "sha256": "e97cd992d3e4a89604547d98bb7808a10dd2b7fd0c465a8d6468685f75af1e20",
+      "upstream_content_hash": "Q7nX7p-fJyGVUnssTG-ODz8oj21GaBucJ_H8oTAIzFU"
     },
     {
       "source": "List/ip/stream_tw.conf",
       "bytes": 529,
-      "sha256": "875e3fe79abca6702bbe96d7859cf7a163c6328fcc21928f30627dc3cf16ea0d",
-      "upstream_content_hash": "ZnL0s6kVGQ_FBWm2Gjj602jUNFEM3IvCFh66DUXMxEo"
+      "sha256": "5a9627fd8e63b5f097c446dd3eecb10ec7e8c0a1a436561bb592befffc2cb85d",
+      "upstream_content_hash": "zN26X1ONO4G5x3yzhWwLHF529MB-bwOAxPMFZCodoi8"
     },
     {
       "source": "List/ip/stream_us.conf",
       "bytes": 605,
-      "sha256": "8362f4a41e9c0e9f3f03305de97ef3c3f5a66a663703cd4a49f858f7c8ca5846",
-      "upstream_content_hash": "vLRtzA5DNXSqnpi10pc5pIjExfe8lagltBKI1cQXuFo"
+      "sha256": "a9fb3a68f03af515a3b6d1ede0ef9ebae9d4f2f646ca3b8565fcee051363994a",
+      "upstream_content_hash": "KDNjS2FeKni8Ay6GXO_2l81G-Hh8G_OCBOP6CM145AI"
     },
     {
       "source": "List/ip/telegram.conf",
@@ -180,20 +180,20 @@
     {
       "source": "List/ip/telegram_asn.conf",
       "bytes": 685,
-      "sha256": "d6d8f75ed1cae4c7de00c86a834c5f630abbc614f28f50f0a63e741ffa8d2cf9",
-      "upstream_content_hash": "q-4xTNYSx86R21Js4bVczyxB2YPM0F8HmBEt-jbA44Y"
+      "sha256": "1c2a574b369dd7d7762e0c196983c9c45f2b666f17209474c46d0577aec4e298",
+      "upstream_content_hash": "UYGJSkUAKX-aZsrzcNnfTCJPJArdt2k3OyZ6hFKtFVU"
     },
     {
       "source": "List/ip/teleproto.conf",
       "bytes": 1116,
-      "sha256": "7ab1403d68646eca4c19f13ebf96808ebf42eebf44e51982466e67f00e1cb502",
-      "upstream_content_hash": "m4nwfeQVBUEMqFes8QCpK8lYP_bF0GXmWzqjOTXMHZs"
+      "sha256": "3ed76634d0b6a4aeb7a9ed9d7d6a81bdfc8b34e4a6a65f61a562f18ddd920a94",
+      "upstream_content_hash": "vuh9TG3PerYchpbmy4HkZvqgVVr2IGBudSPAKiFFqY4"
     },
     {
       "source": "List/non_ip/ai.conf",
-      "bytes": 2250,
-      "sha256": "407f909cbe02d5ae7061ddf182ac1c6441a3a2c19c1273774fea44984279d935",
-      "upstream_content_hash": "dSlXwZsjF_o_jUAVY7S9A5LLP6WA4pRLpY4_HYD3qlY"
+      "bytes": 2276,
+      "sha256": "235c63db85c703a8d9ba0296d0cdd25a6d9cec536a28205d1e10d4f30d2fd8f9",
+      "upstream_content_hash": "mlASt2M64Fm0FnXsUziktXyyP2S5pp270dEw5kfQ7gM"
     },
     {
       "source": "List/non_ip/apple_cdn.conf",
@@ -204,68 +204,68 @@
     {
       "source": "List/non_ip/apple_cn.conf",
       "bytes": 826,
-      "sha256": "a31f9e98c5a4fdd585a7c78b6f3a1994015ab54a57a3d82057bd17f278f6a76f",
-      "upstream_content_hash": "X8kc8kYRsrmysFRnzFpY5Aw2PsmE-xu8_9PdEFl0RFk"
+      "sha256": "d3ff77f2cd869f4054f6d0aff4bc1c11c7715e5c28de4f0b8af05602b59c5370",
+      "upstream_content_hash": "4veh_rIT9jSYhGLMa4TO05QRJ-pSlsqqH0CyaYi1Cyc"
     },
     {
       "source": "List/non_ip/apple_intelligence.conf",
       "bytes": 631,
-      "sha256": "728d4a842e4507e042b929ed599b9a9a3de4e89ba4a29438594470dd40c1a5f8",
-      "upstream_content_hash": "mM7ABwLpXn1--ksvD1oM7ChSbu1LyTRYRKRZhT-up34"
+      "sha256": "2fc8b47e9504682238dd197e4f99ad8aef6b1182e450febe991c4c9d527bff03",
+      "upstream_content_hash": "ZWtO5VCCTSNOslFb0gEHPRpEJ2dXtrpHIfcSr9rirew"
     },
     {
       "source": "List/non_ip/apple_services.conf",
       "bytes": 1157,
-      "sha256": "9c32e8eb6e1d334a85b972791a0afc4b0fc81f57d3a80902a50c9168269f7602",
-      "upstream_content_hash": "D1NZxJ0P8otGR-pmWun3-MR6MHrTyyNdXdnytT_bmcg"
+      "sha256": "b667482fb6d54a362d366f64c8cbc7156666e86a6c3d4e78ebd5d902bfd049a9",
+      "upstream_content_hash": "aaJMws16DyfHUCy6u42u0vR_BVZ0Kkh64eYNXSwXiBI"
     },
     {
       "source": "List/non_ip/cdn.conf",
       "bytes": 3534,
-      "sha256": "e942b399dcd6c636e620322b56ecb0deec09d61287b93ae60406f5c6e973a5ec",
-      "upstream_content_hash": "2-A-ua7q9c1-wq44SGiChuwVtDSUsjXRsN7wZJVQiU4"
+      "sha256": "1c2ed9e3409a11d783f9320d7a5e6036bf35ac9e4d74c7bc9722d6db4977cd7a",
+      "upstream_content_hash": "7O-oDzY9NChfBe2YFy0xRDd5z6Xg4PRnGKIqGyz5d-Y"
     },
     {
       "source": "List/non_ip/cloudmounter.conf",
       "bytes": 3677,
-      "sha256": "5116595983f0b77ed39044d7982725d695f14772a885f3cdadc74e18a06edd03",
-      "upstream_content_hash": "MjF-vIo3UyFZ88jv9sR-Le8KRc7Wd2-Q9EIXNx1lsGc"
+      "sha256": "3e0d5c0668535d923cb6d05c6d9340e7f8b81fac1052d6810646969049b53525",
+      "upstream_content_hash": "ncW56arol5M2BvcVFD00aeNi7iwtA_X-gW-B2Za7n_w"
     },
     {
       "source": "List/non_ip/direct.conf",
       "bytes": 6317,
-      "sha256": "46c65d1a59289d07f52f7652f9d1695d2996f65c125a14593b3eb7322086f8ec",
-      "upstream_content_hash": "cHGPw28cUlHeJPPagi8Xu_fFZ8zOSPij9yiiZy5La3M"
+      "sha256": "4011fbeaae88692b9e54cc53ff7aa3c2f03fd22feba9ffb8aaf96f713c99aff9",
+      "upstream_content_hash": "k_VDhd7lzP38uH5wgC3z4_VE71RUvCu6sVENtqwDeYU"
     },
     {
       "source": "List/non_ip/domestic.conf",
       "bytes": 22814,
-      "sha256": "b80c6ce2b79f3a4ec5288f4297f8ddee4f2ba5e0a42487fe99e1b58d6517e2d6",
-      "upstream_content_hash": "N_pdVXp8iyfQrUnc5h51pGhpsRxOaznwpIfGTXJ5iAY"
+      "sha256": "e361ba2ea80755330e508d6a32aab00c30c60cea0863b30934f815e845ec5ab9",
+      "upstream_content_hash": "ZLykE6Hjpu7zGfZCQzo25eWkRFvvPX-niwvZcjqoJk0"
     },
     {
       "source": "List/non_ip/domestic_cdn.conf",
-      "bytes": 1187,
-      "sha256": "d4b44df33be74f441231224352d357c8d988331671aa271a59f697b8489036af",
-      "upstream_content_hash": "iWrMtpp_6Oe5SVN7MwN0GIKNlIZ5BOYE3U0lTLwYEP4"
+      "bytes": 1481,
+      "sha256": "f9fba41323316e056e29bd3196944dde1ca5f1b034217f34c7fd9b76b2c13aaf",
+      "upstream_content_hash": "NC1yQ_vpOVNSBge1KqTKTWTA-4acjeGOnWZkXuh9X2I"
     },
     {
       "source": "List/non_ip/download.conf",
       "bytes": 874,
-      "sha256": "741c1e7dda34bae2dd7611262c15431a66a50f6bdac24b96f070e1529479a594",
-      "upstream_content_hash": "Yl6ZX6RG9FLOB_BLmHsFfEIamzPZ6LaflomfWznqQkY"
+      "sha256": "4e34576e81852d50ea93bf03b82cbf0fdb9a5ff8b665e01a316db10a11c8c970",
+      "upstream_content_hash": "fDVJdCjMwVctliFmfI5BfNuwNtrPNgI2n0kMZ8RFdHk"
     },
     {
       "source": "List/non_ip/gitlab.conf",
       "bytes": 521,
-      "sha256": "d43baf4354759c0baa342bb63d08f74f52d578ffc95648577221fc869522af17",
-      "upstream_content_hash": "LTG_b_qlPDErtuAnui5YowlQkajrvLWOskSLaX2sYQ0"
+      "sha256": "0f5ba318d801cc34116861818a933f73013c22a5a47ae76aac6b10615ccaf129",
+      "upstream_content_hash": "VDq_Zm0G9uxur6MFzlllr-LinPQ2O6Khj3CvZTDLyVI"
     },
     {
       "source": "List/non_ip/global.conf",
-      "bytes": 33422,
-      "sha256": "9b5e53dc90878f3d4fa6afd56916f46f630ffe9143196384ba6be6300a883bbb",
-      "upstream_content_hash": "YHGpTn9t9tvWQMj8keK8ibhbMiBE1QsH5esYt-Sx3Ik"
+      "bytes": 33453,
+      "sha256": "2b3274c7908b319133f49b5acc838bbb791d6e0d000756e540eebc6897bea519",
+      "upstream_content_hash": "RyZBdJyrQVVbwNG94WyducurJ6P3Q2k2DBXayFTuNbc"
     },
     {
       "source": "List/non_ip/global_plus.conf",
@@ -276,104 +276,104 @@
     {
       "source": "List/non_ip/lan.conf",
       "bytes": 1868,
-      "sha256": "de25958cecccfeb384d58d989ed407f8160575e4aa9a047f9d954eaef68788ae",
-      "upstream_content_hash": "wwd8KNRkyOkoZafVWZ8ujSXwLXKWA1-mfAtFs-3Jnkk"
+      "sha256": "68963030d848916178bef6f392d611e307b38eae147bf5ab416f43ebe008922d",
+      "upstream_content_hash": "nVpX_h0nIyzL5MsuCF2i1KBR5cvjteT_PmImAu9CVzk"
     },
     {
       "source": "List/non_ip/microsoft.conf",
       "bytes": 2714,
-      "sha256": "1cc7293548c9f251adf9e373a57bfef3501f6e6756d8234aed5415a5ead4e439",
-      "upstream_content_hash": "TlRZX95xyWI49Tb2ygU_MHYt2KnmC63VK2RX27P-yFw"
+      "sha256": "3de90401acbd7b9d4ea9cd4b81569ad719060530e7018a0ad5b4aa26d8341f76",
+      "upstream_content_hash": "kpSt12MIFqghX5WQb3ku1xCZJ8-GzY6wctcqQscixWM"
     },
     {
       "source": "List/non_ip/microsoft_cdn.conf",
       "bytes": 3076,
-      "sha256": "9cc652e595d6782cae91b3960306777934ae8609b46d474e452c3e9099bcef7f",
-      "upstream_content_hash": "K4RzL6JCO8505qjgAo7UXMOgd0_ar8hN8OC2pLZUhX0"
+      "sha256": "69f9718d6c83264c3ad40a3e990f024ed96938a31a42a5e5ded5937436dbc3a5",
+      "upstream_content_hash": "eq8M8Ve0COOUX7jpzn9cRAaf-9SuYeV6DFpMYqlMr3g"
     },
     {
       "source": "List/non_ip/my_direct.conf",
       "bytes": 475,
-      "sha256": "335a830ffb386ec1a194c2292507abd93ae2888e03652942cca36fceefcabe9a",
-      "upstream_content_hash": "rzDRCysrJ9kdntEyqBObdHGmq6wlsFMHWA9dZOMIUOA"
+      "sha256": "dc813f0b8171e8e5f395b8767ef182616f31b415dbc87513841c66606abb373f",
+      "upstream_content_hash": "QKm5-qNER_o9KhvPntV8lRHIT696Kk48rxyMkzhSRbY"
     },
     {
       "source": "List/non_ip/my_git.conf",
       "bytes": 600,
-      "sha256": "64e736234911c988b7385f7c8181dcef5446684c12e374cb5a6d646cea5df1ab",
-      "upstream_content_hash": "Xzc-44f3Yfldk4aNlQ-cHjrZ8KwtpgQFW-mKanawi4k"
+      "sha256": "064669df99847b37f45aeacb258e88b57fbca195ed88dbf04d448fa09febd242",
+      "upstream_content_hash": "EkEZvchnM4O6cnX7uThENMVijPsrhOOavpZW8wXwJoY"
     },
     {
       "source": "List/non_ip/my_plus.conf",
       "bytes": 857,
-      "sha256": "d7c2fb3abd98df0befcb391cbf6a84e7356b4fb3a13950f3bc2a015d348cf1f8",
-      "upstream_content_hash": "nz4bK9VUlC1EQ7rf53JVdv7guVn9QCVaKNWnGFAKgWI"
+      "sha256": "f3b41cfe916ca14ff2b06bca6de27f709078d6172ec7680598c2a16f18788278",
+      "upstream_content_hash": "RBGeUJdIezdUpljGnm0Q2CvsiRmeVW8Om9TAohba_Xs"
     },
     {
       "source": "List/non_ip/my_proxy.conf",
       "bytes": 824,
-      "sha256": "f50ffd80a0b14f5ea7c80cc1071f059be2f99593fe3b833a8c67d9d64360eda8",
-      "upstream_content_hash": "VIqX_FUsOlA5AClwSushXyjfpoJCYaw75QNopSaPS8w"
+      "sha256": "5968b792ece8492b1902806550fd07465c05c73e5382a4dbb0934bbfada3cfd7",
+      "upstream_content_hash": "v9lgFYWbp-BeGxaFIP333QzaAjgEoRX8W4Salylh7i8"
     },
     {
       "source": "List/non_ip/my_reject.conf",
       "bytes": 2125,
-      "sha256": "605ace479ff4623aa481af15329a073af4bae9941f2a3666b6d10a4f05e890c0",
-      "upstream_content_hash": "Ag1zsk-sh_WZp9imBn-42AqPNDUkuUtgRtHsKjEqzi8"
+      "sha256": "01c21c22cf5c7089ffe17163862f61c4345322b6b260ce70a00122085c48334a",
+      "upstream_content_hash": "W-aSLpKGQftY39zJ-4wQfaS8xgTStTN88-nwkHF2HUQ"
     },
     {
       "source": "List/non_ip/my_tw.conf",
       "bytes": 712,
-      "sha256": "54c6eaf376da8d659de28365e17170e2cfa6da19e1008a3cee91f7ce64e72de1",
-      "upstream_content_hash": "D9eoZpVOxl_OooWg8z8csWs3cr8UVkP0KrGKRKT8TSw"
+      "sha256": "2e2086c9785bcfc85aeca04d178812b2482cf948d489e13a2f074d6314d4b666",
+      "upstream_content_hash": "NlcB5YwzezGknt60N2icI0pYrLrl4ADGdxwCZJ8MKZY"
     },
     {
       "source": "List/non_ip/my_us.conf",
       "bytes": 547,
-      "sha256": "4ac1fd96e10418fecba26b36bafc0b87f5068c9aea2bc17bfa5b9f1c7295c8b4",
-      "upstream_content_hash": "307fzYyqGyPzMZTUrMDPnNnLcR65SMFRxEL2tHBLQ5E"
+      "sha256": "42cf8aba4e1f14a852d2415cf4cb0c58aadf69172b89c0a5a99ec92cf3ef7810",
+      "upstream_content_hash": "_Xjb0YphiwdRIgdIsWpHeaighU6Zz6e0-608JVC3N2Q"
     },
     {
       "source": "List/non_ip/neteasemusic.conf",
       "bytes": 608,
-      "sha256": "8e3017a526f50ed80deddf4b26339f25cc0f60ad1c4ef0667ec7080f3ee1215e",
-      "upstream_content_hash": "ENn2cYM3OsxN_KwEr498kSw6AxuL-ibfKIShjBVdSUo"
+      "sha256": "07ade2e8ab802aad1d649e8d034304f44e8907bd19f0a3d6b3cd0ce6e076ce57",
+      "upstream_content_hash": "9AAzmCywAmgKGiSqhf7zOiV0i1iqOGTPVMRjG_tGdIQ"
     },
     {
       "source": "List/non_ip/reject-drop.conf",
-      "bytes": 1443,
-      "sha256": "3b82993861c30b4dbd8240fc160728fcd390804aaee51ac08d4dee398972af81",
-      "upstream_content_hash": "8-tP-tZx1gxM9UU-KU5ADxzy4lAFyqkCWUk_yP78uvY"
+      "bytes": 1415,
+      "sha256": "0e8d99ea42584713bf48c98486fbb409eae3a8e0891fd5ed37f3aae52a3833ee",
+      "upstream_content_hash": "KGmEtnALoQGMXZq9x4SIWUZO2VpEFxZeuE_W3TE-8K8"
     },
     {
       "source": "List/non_ip/reject-no-drop.conf",
       "bytes": 1908,
-      "sha256": "e0d48603980bd4c5862b0727e93ab0446d2c22a2a814cf4e2cbb5da28b2b8254",
-      "upstream_content_hash": "124mXAwCOn0RJq0Psx6DxcV-dpZqJjo0s50kTQ_t0Xo"
+      "sha256": "d73e19ee02bc75b56476bc80d2e683db336a80c8f6195d4b001902096f847681",
+      "upstream_content_hash": "WiqhFHU1LfJ6f2ICq0FrAiJKbIFl7oz8Fnq6U0qD_S4"
     },
     {
       "source": "List/non_ip/reject-url-regex.conf",
       "bytes": 12200,
-      "sha256": "98665b3699b83b37f6ed5bd00b97fdf40290e76504137d158420499986655027",
-      "upstream_content_hash": "W1AfIheFOdAKNrm0W2siy5QXhb_h3bx-k4YixNZDk2E"
+      "sha256": "3da53258526dc0000aabbbb41acc76a11a0207e0fea2211c9352922bd0cb68bf",
+      "upstream_content_hash": "UiQIoyNXDx8RDVCNgvBJDjnh9S9CWYHnCiLeMKtH_dU"
     },
     {
       "source": "List/non_ip/reject.conf",
-      "bytes": 13667,
-      "sha256": "a20731d45036217728e6324ac46acc34cf1b0ab077b63424c24fc500aa7a7d12",
-      "upstream_content_hash": "INrGk-ezCTScFnqNxL7XBzfCDbushJo09K91o1iOpjc"
+      "bytes": 13639,
+      "sha256": "0c488325a999d070bc3c8e1be59c6b3a0ee3e787ec78991a4cb2a831503cb438",
+      "upstream_content_hash": "_kRj96_KQpeFvDnPGAmWiv60VZlVT3cUjmJ1oK5-jQ0"
     },
     {
       "source": "List/non_ip/sogouinput.conf",
       "bytes": 879,
-      "sha256": "46884691525c0fb7058ff6dd06fb2d78174c8ab2759114ccbaa65de8b4554ccc",
-      "upstream_content_hash": "sONBbCq9K1oAt_qZTCxXcfzJULX8xQkT44MbiKyNDs0"
+      "sha256": "68bbdb2a96fa16e3f05cc0aaa6adaf9a1d98d0755b9ea6b333c06666dc81a0cd",
+      "upstream_content_hash": "rLWxlQN11qhSpzlyfZhFWNPaASwxV-PYv41BPBbgO_k"
     },
     {
       "source": "List/non_ip/stream.conf",
       "bytes": 10487,
-      "sha256": "e35f4e37b3e1a39c6c2a1c09750299c4318feb72b65a6e79a18b4a2b39f44ce6",
-      "upstream_content_hash": "zUz1VG1GEGDNA7O_peH1kT11FMk5EfMyBg-nwRQGpoE"
+      "sha256": "0a4b1e5d25f198831865c1f4d278f94e83a495c3da361230e458ac7bfc45f18a",
+      "upstream_content_hash": "lM7KlfVZFV1vvG55vt6WoLvq5NscabKNatDSEpQF7V8"
     },
     {
       "source": "List/non_ip/stream_biliintl.conf",
@@ -384,44 +384,44 @@
     {
       "source": "List/non_ip/stream_eu.conf",
       "bytes": 704,
-      "sha256": "722e0d571b44a13a06f3d17a7d74206d9023d5f34a4702e6298e37c98566180d",
-      "upstream_content_hash": "0AtQ0cIRB4P9XGuJwl6u57YZWGh1LJ74T1fcd8hNCPI"
+      "sha256": "afb05a1551b025867e4cc43529968e8e8c563caff11c8e4d612d2b91171169cb",
+      "upstream_content_hash": "Y_3YZViZ7OxMV-9XozYZLbqf3rbunbK7w3D_xLOIyos"
     },
     {
       "source": "List/non_ip/stream_hk.conf",
       "bytes": 1558,
-      "sha256": "7893cb28a7e5f5cea8a122445e3331c98227c18cd2e7ca8282ddbde2705176e4",
-      "upstream_content_hash": "b5fzRWVVGo1UODbyCiUQ6AYBcWZNUDvh2dxVIkJ2sBA"
+      "sha256": "2c1bce9c1cc8f47cc0b5e2b8a41a4c476622992ee3590355b272a1929cddaefe",
+      "upstream_content_hash": "wJukzR9lgFTHDQLoIiUiQXebWfPYxTqY_cKKy1c7Vlg"
     },
     {
       "source": "List/non_ip/stream_jp.conf",
       "bytes": 1221,
-      "sha256": "ad79821bb7d7c381e28f8b6972d487218a6176b87f60671901d9e2473f5c3645",
-      "upstream_content_hash": "o9eZA3Ruix5295CoJGACtVayWgYRhSEtWxODLo4k3hE"
+      "sha256": "6d9bccc801b10b9f9195a3274c3e86665b40234dd2f777943cd36b3506096752",
+      "upstream_content_hash": "yjvALENUrmOuRqEuxGj5Qu30cHOT8sCnaz-zF8rZgtY"
     },
     {
       "source": "List/non_ip/stream_kr.conf",
       "bytes": 527,
-      "sha256": "40aa62a2122605612a5db88d51bb447d0d34cb95f8ab4b20cee4993f2aec33af",
-      "upstream_content_hash": "k47Qitigr-BxjFePp3pm2WJhUEzZZ6vtBZgI8YSsOL0"
+      "sha256": "c657f71b31b53e8b4344d052fdaf4bd295ff5f8ca63ef8093251a63b712fae3c",
+      "upstream_content_hash": "McQkggmEkSKRY6bR6YNTCI5JpSgLKFAf-sGIHom6YyQ"
     },
     {
       "source": "List/non_ip/stream_tw.conf",
       "bytes": 1612,
-      "sha256": "c3abeaed7b3783c55de5f7e8a718112f8fa477e919b3d7beaef6174433306025",
-      "upstream_content_hash": "ruEIgFz_Uz4nk9-1mFHd17vYiuY0KCWhK2jF3w1quU4"
+      "sha256": "244f5a011018f2c2ecedc6e8dc6a4637c4b224531719bd26fdafeac8d186ec16",
+      "upstream_content_hash": "JuqH5km4eCY9V_RMYWjPvpxh8mvNTcnjYr9Y_UJpLsY"
     },
     {
       "source": "List/non_ip/stream_us.conf",
       "bytes": 1959,
-      "sha256": "54887849393eb274da450ac0479c6e054a2227811be810f99dc39a0c1072ee83",
-      "upstream_content_hash": "1c99FkWwVGA40EBMc9pM_6I83ihmuw58OKO8ssevRXg"
+      "sha256": "18995ff3d4b8f862951cf1987b16c38c718706b1e33b26a3b0db7ddc4b30b3e8",
+      "upstream_content_hash": "KRbwSQvBRkN3cf5bP8yIlVP6Q9g7-6Wnlo1bDK3LgAQ"
     },
     {
       "source": "List/non_ip/telegram.conf",
       "bytes": 834,
-      "sha256": "bccbd162554d2cb56b16cdd59fbc2d1abec645bd53c9db18460137ffccbbc2a2",
-      "upstream_content_hash": "N5Chi4AVgtC3LLLZlmGjDDDOXFQFBqND031e-y63yX8"
+      "sha256": "c9a9f62feb3215ac8d3583d4d0666ae3000474fdc0a404b4208d643c0a1724ff",
+      "upstream_content_hash": "TMYuomGy8dWdWy6zeoPA_VOiQ4tkDMEas0T9jt6fYA4"
     }
   ]
 }

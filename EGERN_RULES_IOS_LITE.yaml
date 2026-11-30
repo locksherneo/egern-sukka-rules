@@ -34,6 +34,14 @@ rules:
       policy: "YOUR_POLICY"
       update_interval: 86400
   - rule_set:
+      match: "https://raw.githubusercontent.com/locksherneo/egern-sukka-rules/main/lite/ip/ai.non_ip.yaml"
+      policy: "YOUR_POLICY"
+      update_interval: 86400
+  - rule_set:
+      match: "https://raw.githubusercontent.com/locksherneo/egern-sukka-rules/main/lite/ip/reject.non_ip.yaml"
+      policy: "REJECT"
+      update_interval: 86400
+  - rule_set:
       match: "https://raw.githubusercontent.com/locksherneo/egern-sukka-rules/main/lite/ip/ai.yaml"
       policy: "YOUR_POLICY"
       update_interval: 86400

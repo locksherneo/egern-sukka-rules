@@ -1,0 +1,7 @@
+# Upstream: Sukka Ruleset by Sukka (@SukkaW)
+# Source: https://ruleset.skk.moe/List/ip/stream_us.conf
+# Upstream license: AGPL-3.0
+
+domain_set:
+  - "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
+

@@ -1,7 +1,7 @@
 {
   "version": "V1.3.0",
   "stats": {
-    "source_rule_lines": 408076,
+    "source_rule_lines": 407027,
     "generated": 73,
     "deprecated": 3,
     "duplicates_removed": 1,
@@ -12,7 +12,7 @@
     "ipv6_networks_pruned": 2,
     "no_resolve_files": 13
   },
-  "conversion_coverage_percent": 99.968398,
+  "conversion_coverage_percent": 99.968317,
   "generated_by_category": {
     "domain": 9,
     "ip": 27,
@@ -154,7 +154,7 @@
       "strict_non_ip": "ip/ai.non_ip.yaml",
       "strict_no_resolve": "ip/ai.no_resolve.yaml",
       "strict_resolve": "ip/ai.resolve.yaml",
-      "no_resolve_rules": 442,
+      "no_resolve_rules": 572,
       "resolve_rules": 1
     },
     {
@@ -164,7 +164,7 @@
       "strict_no_resolve": "ip/reject.no_resolve.yaml",
       "strict_resolve": "ip/reject.resolve.yaml",
       "no_resolve_rules": 42,
-      "resolve_rules": 735
+      "resolve_rules": 736
     }
   ],
   "skipped_files": [
@@ -336,7 +336,7 @@
       "ip": 27,
       "non_ip": 36
     },
-    "total_rules": 24132,
+    "total_rules": 22214,
     "max_rules_per_set": 25000,
     "excluded_files": [
       {
@@ -381,12 +381,12 @@
   },
   "default_branch": "main",
   "safety_guard": {
-    "previous_files": 64,
+    "previous_files": 73,
     "current_files": 73,
-    "previous_source_rules": 404986,
-    "current_source_rules": 408076,
+    "previous_source_rules": 408076,
+    "current_source_rules": 407027,
     "file_drop_percent": 0.0,
-    "rule_drop_percent": 0.0,
+    "rule_drop_percent": 0.25706,
     "required_rulesets": [
       "domain/apple_cdn.yaml",
       "domain/cdn.yaml",

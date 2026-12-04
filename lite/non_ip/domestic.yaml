@@ -33,6 +33,7 @@ domain_set:
   - "gstore.val.manlaxy.com"
   - "media.cdn.queniuqe.com"
   - "cdnstatic.tencentcs.com"
+  - "challenges.cloudflare-cn.com"
 
 domain_suffix_set:
   - "3.cn"
@@ -395,6 +396,7 @@ domain_suffix_set:
   - "fliggy.com"
   - "futunn.com"
   - "gdtimg.com"
+  - "goproxy.cn"
   - "guancha.cn"
   - "hao123.com"
   - "haosou.com"
@@ -798,6 +800,7 @@ domain_suffix_set:
   - "oppomobile.com"
   - "qyerstatic.com"
   - "rednotecdn.com"
+  - "shangri-la.com"
   - "steamchina.com"
   - "tianyancha.com"
   - "toutiaoimg.com"

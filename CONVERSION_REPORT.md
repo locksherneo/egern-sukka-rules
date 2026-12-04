@@ -9,14 +9,14 @@ Upstream: https://ruleset.skk.moe/
 | Item | Count |
 |---|---:|
 | Generated Egern rulesets | 73 |
-| Clean source rules | 406849 |
+| Clean source rules | 655047 |
 | Removed Sukka markers | 3 |
 | Removed duplicate rules | 1 |
 | Covered domain suffixes removed | 0 |
 | Covered exact domains removed | 1 |
 | IPv4 CIDR networks compressed | 0 |
 | IPv6 CIDR networks compressed | 2 |
-| Conversion coverage | 99.9683% |
+| Conversion coverage | 99.9803% |
 | no_resolve rulesets | 13 |
 | Mixed no_resolve source files | 2 |
 | Strict semantic companion files | 6 |
@@ -25,7 +25,7 @@ Upstream: https://ruleset.skk.moe/
 | Unsupported source rules | 129 |
 | Invalid source rules | 0 |
 | iOS Lite rulesets | 69 |
-| iOS Lite total rules | 22249 |
+| iOS Lite total rules | 22257 |
 | iOS Lite excluded files | 4 |
 
 ## Marker cleanup by category
@@ -64,7 +64,7 @@ Upstream: https://ruleset.skk.moe/
 - Previous full rulesets: 73
 - Current full rulesets: 73
 - Ruleset decrease: 0.00%
-- Source rule decrease: 0.04%
+- Source rule decrease: 0.00%
 - Manual override: False
 
 ## Mixed no_resolve semantics
@@ -278,7 +278,7 @@ in the displayed order and assign all of them the same policy:
 - `non_ip/my_reject.conf:63: PROCESS-NAME,LemonAgent`
 - `non_ip/my_reject.conf:64: PROCESS-NAME,LemonService`
 - `non_ip/my_reject.conf:66: AND,((DOMAIN-KEYWORD,genuine), (DOMAIN-KEYWORD,autodesk))`
-- `non_ip/reject-no-drop.conf:58: AND,((PROTOCOL,UDP), (DOMAIN-SUFFIX,googlevideo.com))`
+- `non_ip/reject-no-drop.conf:64: AND,((PROTOCOL,UDP), (DOMAIN-SUFFIX,googlevideo.com))`
 - `non_ip/sogouinput.conf:25: PROCESS-NAME,SogouInput`
 - `non_ip/sogouinput.conf:26: PROCESS-NAME,SogouTaskManager`
 - `non_ip/sogouinput.conf:27: PROCESS-NAME,SogouServices`

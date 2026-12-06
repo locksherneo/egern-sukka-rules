@@ -1,6 +1,6 @@
 {
   "converter_version": "V1.3.0",
-  "upstream_build": "2026-12-05T14:25:05.700Z",
+  "upstream_build": "2026-12-06T14:27:18.388Z",
   "upstream_url": "https://ruleset.skk.moe",
   "source_files": [
     {
@@ -11,9 +11,9 @@
     },
     {
       "source": "List/domainset/cdn.conf",
-      "bytes": 90216,
-      "sha256": "9f7827be592d24990e1a44f3aea46a264f2611994a15e9d7629de10faf796f35",
-      "upstream_content_hash": "Pu7k7A-RDdEpm37YQwJDuAiXoPx2yryNs0sc09RGjVc"
+      "bytes": 90269,
+      "sha256": "bcf2caac2ff73794e5e3e1fab48657281cf15620d6ecd4f6e856b06a5118986c",
+      "upstream_content_hash": "qv9VU0hNbjNVbsqHX5g4Iq0CQLyb4zxBbmzXI3mOC4s"
     },
     {
       "source": "List/domainset/download.conf",
@@ -35,21 +35,21 @@
     },
     {
       "source": "List/domainset/reject.conf",
-      "bytes": 3380624,
-      "sha256": "391484b8a458d535ad234c0cbe7f29bcde00db1a7adc5091042978f6c740c352",
-      "upstream_content_hash": "_E_djDCHtaL4YnBxSmMZN6lnEQxPWmRMkJwnVUe1KSY"
+      "bytes": 3380765,
+      "sha256": "dd73c0b2471b0f23a2cd970aebf6b6df43d9c963c616f8d4826768666de6be3b",
+      "upstream_content_hash": "01gTsUi8uNA1nZS-JITctd00fncEnsaGBjD6Ar4vV_8"
     },
     {
       "source": "List/domainset/reject_extra.conf",
-      "bytes": 7132399,
-      "sha256": "0d51ca7158d21e7ed1413e49f1926a024bb7a10f9e9b6d7db225cc9f2a68903e",
-      "upstream_content_hash": "-3BUFp4dhNn6JYR1Ee7yhHUNfuOGg63chzlz9Fr1hjM"
+      "bytes": 7133563,
+      "sha256": "6e940b99dbce4488f02499011ba820706f58a912b31b3dc7e8790b2ca9f6704e",
+      "upstream_content_hash": "pGuLWNzj3ELf92PTJVCWrpE_7VBPwmgB3IyFr53ZE84"
     },
     {
       "source": "List/domainset/reject_phishing.conf",
-      "bytes": 2700826,
-      "sha256": "0ff82c259e21322ace725e735af0a69d93495e5505595cd73b81bb058e512c5b",
-      "upstream_content_hash": "XxHY3OQLv-v_BORyCOEdr_Uo4RRpKjwP_mQQqjOYeA0"
+      "bytes": 2694306,
+      "sha256": "8ed6f27be4bf6db8e83bae53faabe504d6611b167ab641919864ff57f7fa18de",
+      "upstream_content_hash": "tfCemJSnnkDFt6OKjgsKU50MeF4hY7L277vwklg_VYc"
     },
     {
       "source": "List/domainset/reject_sukka.conf",
@@ -59,15 +59,15 @@
     },
     {
       "source": "List/domainset/speedtest.conf",
-      "bytes": 90832,
-      "sha256": "bfac826d8360c6de2249ee7065641910d251e3e0a0bc4cc7d1f4e3f0f6aa20fb",
-      "upstream_content_hash": "Wxz0572nIHv-uuTjJfJ2_KOIRMuXwlBkfg0QJ5SAhpY"
+      "bytes": 90906,
+      "sha256": "e23defb64f8856febe79a316f5deb91995c6c7feca96f04d0f13b69d0fc24531",
+      "upstream_content_hash": "e31xVy0au2uf2Oi5WmjkzwFHusjAr7gFicjanV5mq8U"
     },
     {
       "source": "List/ip/ai.conf",
-      "bytes": 21898,
-      "sha256": "5aee2cf3659a97e86bf53619424031c0542056cb09c668ff58dc44331a8ef01b",
-      "upstream_content_hash": "bANjlC102ifCqohE5Hy5699lddpMqCEYcxQWcvxfwUw"
+      "bytes": 22156,
+      "sha256": "4db6fdf982fa6576cf7181903fcdf6f8740c497a90b16b85f2586cdba220ec4e",
+      "upstream_content_hash": "sCALGIQl4B4bs4J04vLNC9JY_GDn359OVXyFKOYSI6Q"
     },
     {
       "source": "List/ip/apple_services.conf",
@@ -83,9 +83,9 @@
     },
     {
       "source": "List/ip/china_ip.conf",
-      "bytes": 91843,
-      "sha256": "0ddcead15f11b4a326f8d00336156969701982a7daf3520f03ec6ee193b212d8",
-      "upstream_content_hash": "B552fINCtypsS4NU81or95yzc9bkNpXjmhOdvYcrR8k"
+      "bytes": 91867,
+      "sha256": "6bafec7afdd209be41ab88118d10cd5b0b3dbe06da52043ef4f92611956110c8",
+      "upstream_content_hash": "htvUWBygkPdugWuBo3V9bprPzVMHwRRIZ_8AyrSVvcs"
     },
     {
       "source": "List/ip/china_ip_ipv6.conf",
@@ -245,9 +245,9 @@
     },
     {
       "source": "List/non_ip/domestic_cdn.conf",
-      "bytes": 1811,
-      "sha256": "181b0a2d0c5e21fd2d4a8b5703067af2b9f53b1104e083d025a29d48f64e67b2",
-      "upstream_content_hash": "VeOx9mSIrj_4bIdiEILPZhFkBVKDwsK-y_o8QddOy90"
+      "bytes": 1839,
+      "sha256": "7c566cb41f41b51328e4586511f215e7436cefdc80b179c0ca20f92cd64b6f6a",
+      "upstream_content_hash": "TaLxyw0zPzntfOVMAJMXg6ggoUadcIfbuZEpXS6aTME"
     },
     {
       "source": "List/non_ip/download.conf",

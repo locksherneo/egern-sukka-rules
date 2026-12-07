@@ -9,7 +9,7 @@ Upstream: https://ruleset.skk.moe/
 | Item | Count |
 |---|---:|
 | Generated Egern rulesets | 73 |
-| Clean source rules | 655569 |
+| Clean source rules | 655926 |
 | Removed Sukka markers | 3 |
 | Removed duplicate rules | 1 |
 | Covered domain suffixes removed | 0 |
@@ -25,7 +25,7 @@ Upstream: https://ruleset.skk.moe/
 | Unsupported source rules | 129 |
 | Invalid source rules | 0 |
 | iOS Lite rulesets | 69 |
-| iOS Lite total rules | 22325 |
+| iOS Lite total rules | 22330 |
 | iOS Lite excluded files | 4 |
 
 ## Marker cleanup by category
@@ -64,7 +64,7 @@ Upstream: https://ruleset.skk.moe/
 - Previous full rulesets: 73
 - Current full rulesets: 73
 - Ruleset decrease: 0.00%
-- Source rule decrease: 0.03%
+- Source rule decrease: 0.00%
 - Manual override: False
 
 ## Mixed no_resolve semantics
@@ -81,7 +81,7 @@ in the displayed order and assign all of them the same policy:
 - Source: `ip/reject.conf`
   1. `ip/reject.non_ip.yaml` (domain and other non-IP rules)
   2. `ip/reject.no_resolve.yaml` (42 rules; DNS resolution disabled)
-  3. `ip/reject.resolve.yaml` (736 rules; normal DNS behavior)
+  3. `ip/reject.resolve.yaml` (739 rules; normal DNS behavior)
   - Compatibility filename: `ip/reject.yaml`
 
 ## Rulesets with no_resolve

@@ -1,6 +1,6 @@
 {
   "converter_version": "V1.3.0",
-  "upstream_build": "2026-12-06T14:27:18.388Z",
+  "upstream_build": "2026-12-07T17:03:53.903Z",
   "upstream_url": "https://ruleset.skk.moe",
   "source_files": [
     {
@@ -35,21 +35,21 @@
     },
     {
       "source": "List/domainset/reject.conf",
-      "bytes": 3380765,
-      "sha256": "dd73c0b2471b0f23a2cd970aebf6b6df43d9c963c616f8d4826768666de6be3b",
-      "upstream_content_hash": "01gTsUi8uNA1nZS-JITctd00fncEnsaGBjD6Ar4vV_8"
+      "bytes": 3387663,
+      "sha256": "4a606b981adf41ae9f60faa7e11244ce0f7e51c905455d0ccb048dad7bd20c1c",
+      "upstream_content_hash": "Doh7umTKkgOvQRwU1TaTu-CLXEKjKyNZuREXzVaa-3c"
     },
     {
       "source": "List/domainset/reject_extra.conf",
-      "bytes": 7133563,
-      "sha256": "6e940b99dbce4488f02499011ba820706f58a912b31b3dc7e8790b2ca9f6704e",
-      "upstream_content_hash": "pGuLWNzj3ELf92PTJVCWrpE_7VBPwmgB3IyFr53ZE84"
+      "bytes": 7123039,
+      "sha256": "7d5319c3c9a5b49cab5e80c1d0211c6670a4b04a77e07e4aefc52332b9454838",
+      "upstream_content_hash": "EOxvjzekg5y5TRqFuenfcs8-ktA5NqovtpYvd2UZp0w"
     },
     {
       "source": "List/domainset/reject_phishing.conf",
-      "bytes": 2694306,
-      "sha256": "8ed6f27be4bf6db8e83bae53faabe504d6611b167ab641919864ff57f7fa18de",
-      "upstream_content_hash": "tfCemJSnnkDFt6OKjgsKU50MeF4hY7L277vwklg_VYc"
+      "bytes": 2707049,
+      "sha256": "0e6e4dff0c06aa9321126ab0e40f751483aff2da9f78cc09b05d99587a1c5754",
+      "upstream_content_hash": "WC47DJd-tvk9b5zjt3-6utLRxCgcwzQN1Hc7NVxgBiM"
     },
     {
       "source": "List/domainset/reject_sukka.conf",
@@ -83,15 +83,15 @@
     },
     {
       "source": "List/ip/china_ip.conf",
-      "bytes": 91867,
-      "sha256": "6bafec7afdd209be41ab88118d10cd5b0b3dbe06da52043ef4f92611956110c8",
-      "upstream_content_hash": "htvUWBygkPdugWuBo3V9bprPzVMHwRRIZ_8AyrSVvcs"
+      "bytes": 91818,
+      "sha256": "fe19ccd402df504709c4384992e50ab4b33dac7c0324cc5f7609516580cc8b43",
+      "upstream_content_hash": "G_G7z-NFyUAv9Lo6Pnr9l0rhsISdrJJPhudFDY18Ik0"
     },
     {
       "source": "List/ip/china_ip_ipv6.conf",
-      "bytes": 34973,
-      "sha256": "2d295f8e326ddde8d64bc70a2e0da0fcf79df668beb5f4e80263171d20b0a4fe",
-      "upstream_content_hash": "Jzg5_nZFMZv2lrYQXMBZ6NnWYqnD_BBt80UzSJnqEI0"
+      "bytes": 34997,
+      "sha256": "4445afb3f0b2e214ee5138042e774479c9982eb82d2ef4b3097a46a3af5a0ae3",
+      "upstream_content_hash": "mPprWDADENWtHHAOi12dQmLQJ3axNJg5dkNYIKTAgUo"
     },
     {
       "source": "List/ip/domestic.conf",
@@ -119,9 +119,9 @@
     },
     {
       "source": "List/ip/reject.conf",
-      "bytes": 22266,
-      "sha256": "369b8b0b8a9fd0bcb8bb7779ecb79fc57a59283732ad03be92f8d542f27da3d2",
-      "upstream_content_hash": "G3cr-4YOivKk4edeIWTPcvhVlXanDacxF-bFLx8KHZ4"
+      "bytes": 22345,
+      "sha256": "fa74e5726d8dbafd48dc1ba4d49f73a62535b5c2611ef527439d6e9460bbc40d",
+      "upstream_content_hash": "UghVTTTNUw0NDO-ZvqAiKdw6EvyzZeRNQ3OlDHr2-YQ"
     },
     {
       "source": "List/ip/stream.conf",

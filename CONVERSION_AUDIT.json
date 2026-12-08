@@ -1,7 +1,7 @@
 {
   "version": "V1.3.0",
   "stats": {
-    "source_rule_lines": 655926,
+    "source_rule_lines": 657729,
     "generated": 73,
     "deprecated": 3,
     "duplicates_removed": 1,
@@ -12,7 +12,7 @@
     "ipv6_networks_pruned": 2,
     "no_resolve_files": 13
   },
-  "conversion_coverage_percent": 99.980337,
+  "conversion_coverage_percent": 99.980391,
   "generated_by_category": {
     "domain": 9,
     "ip": 27,
@@ -22,15 +22,14 @@
     "domain_marker": "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe",
     "keyword_marker_pattern": "^this[_-]?rule[_-]?set[_-]?is[_-]?made[_-]?by[_-]?sukkaw?$",
     "source_files": 70,
-    "marker_files": 3,
-    "removed_total": 3,
+    "marker_files": 2,
+    "removed_total": 2,
     "removed_by_category": {
       "domainset": 1,
-      "ip": 1,
       "non_ip": 1
     },
     "removed_by_kind": {
-      "domain_marker": 2,
+      "domain_marker": 1,
       "keyword_marker": 1
     },
     "files_without_marker": [
@@ -60,6 +59,7 @@
       "ip/stream_kr.conf",
       "ip/stream_tw.conf",
       "ip/stream_us.conf",
+      "ip/telegram.conf",
       "ip/telegram_asn.conf",
       "ip/teleproto.conf",
       "non_ip/ai.conf",
@@ -105,17 +105,7 @@
         "removed": 1,
         "markers": [
           {
-            "line": 3483,
-            "kind": "domain_marker"
-          }
-        ]
-      },
-      {
-        "file": "ip/telegram.conf",
-        "removed": 1,
-        "markers": [
-          {
-            "line": 16,
+            "line": 3486,
             "kind": "domain_marker"
           }
         ]
@@ -154,7 +144,7 @@
       "strict_non_ip": "ip/ai.non_ip.yaml",
       "strict_no_resolve": "ip/ai.no_resolve.yaml",
       "strict_resolve": "ip/ai.resolve.yaml",
-      "no_resolve_rules": 598,
+      "no_resolve_rules": 843,
       "resolve_rules": 1
     },
     {
@@ -325,6 +315,7 @@
     "IP_CONTAINS_DOMAIN: ip/stream_kr.conf",
     "IP_CONTAINS_DOMAIN: ip/stream_tw.conf",
     "IP_CONTAINS_DOMAIN: ip/stream_us.conf",
+    "IP_CONTAINS_DOMAIN: ip/telegram.conf",
     "IP_CONTAINS_DOMAIN: ip/telegram_asn.conf",
     "IP_CONTAINS_DOMAIN: ip/teleproto.conf"
   ],
@@ -336,7 +327,7 @@
       "ip": 27,
       "non_ip": 36
     },
-    "total_rules": 22330,
+    "total_rules": 22831,
     "max_rules_per_set": 25000,
     "excluded_files": [
       {
@@ -383,8 +374,8 @@
   "safety_guard": {
     "previous_files": 73,
     "current_files": 73,
-    "previous_source_rules": 655569,
-    "current_source_rules": 655926,
+    "previous_source_rules": 655926,
+    "current_source_rules": 657729,
     "file_drop_percent": 0.0,
     "rule_drop_percent": 0.0,
     "required_rulesets": [

@@ -9,14 +9,14 @@ Upstream: https://ruleset.skk.moe/
 | Item | Count |
 |---|---:|
 | Generated Egern rulesets | 73 |
-| Clean source rules | 655926 |
-| Removed Sukka markers | 3 |
+| Clean source rules | 657729 |
+| Removed Sukka markers | 2 |
 | Removed duplicate rules | 1 |
 | Covered domain suffixes removed | 0 |
 | Covered exact domains removed | 1 |
 | IPv4 CIDR networks compressed | 0 |
 | IPv6 CIDR networks compressed | 2 |
-| Conversion coverage | 99.9803% |
+| Conversion coverage | 99.9804% |
 | no_resolve rulesets | 13 |
 | Mixed no_resolve source files | 2 |
 | Strict semantic companion files | 6 |
@@ -25,18 +25,17 @@ Upstream: https://ruleset.skk.moe/
 | Unsupported source rules | 129 |
 | Invalid source rules | 0 |
 | iOS Lite rulesets | 69 |
-| iOS Lite total rules | 22330 |
+| iOS Lite total rules | 22831 |
 | iOS Lite excluded files | 4 |
 
 ## Marker cleanup by category
 
 - `domainset`: 1
-- `ip`: 1
 - `non_ip`: 1
 
 ## Marker cleanup by type
 
-- `domain_marker`: 2
+- `domain_marker`: 1
 - `keyword_marker`: 1
 
 ## iOS Lite output
@@ -75,7 +74,7 @@ in the displayed order and assign all of them the same policy:
 
 - Source: `ip/ai.conf`
   1. `ip/ai.non_ip.yaml` (domain and other non-IP rules)
-  2. `ip/ai.no_resolve.yaml` (598 rules; DNS resolution disabled)
+  2. `ip/ai.no_resolve.yaml` (843 rules; DNS resolution disabled)
   3. `ip/ai.resolve.yaml` (1 rules; normal DNS behavior)
   - Compatibility filename: `ip/ai.yaml`
 - Source: `ip/reject.conf`
@@ -128,6 +127,7 @@ in the displayed order and assign all of them the same policy:
 - `ip/stream_kr.conf`
 - `ip/stream_tw.conf`
 - `ip/stream_us.conf`
+- `ip/telegram.conf`
 - `ip/telegram_asn.conf`
 - `ip/teleproto.conf`
 - `non_ip/ai.conf`
@@ -331,5 +331,6 @@ in the displayed order and assign all of them the same policy:
 - `IP_CONTAINS_DOMAIN: ip/stream_kr.conf`
 - `IP_CONTAINS_DOMAIN: ip/stream_tw.conf`
 - `IP_CONTAINS_DOMAIN: ip/stream_us.conf`
+- `IP_CONTAINS_DOMAIN: ip/telegram.conf`
 - `IP_CONTAINS_DOMAIN: ip/telegram_asn.conf`
 - `IP_CONTAINS_DOMAIN: ip/teleproto.conf`

@@ -9,7 +9,7 @@ Upstream: https://ruleset.skk.moe/
 | Item | Count |
 |---|---:|
 | Generated Egern rulesets | 73 |
-| Clean source rules | 661266 |
+| Clean source rules | 662897 |
 | Removed Sukka markers | 2 |
 | Removed duplicate rules | 1 |
 | Covered domain suffixes removed | 0 |
@@ -25,7 +25,7 @@ Upstream: https://ruleset.skk.moe/
 | Unsupported source rules | 129 |
 | Invalid source rules | 0 |
 | iOS Lite rulesets | 69 |
-| iOS Lite total rules | 22879 |
+| iOS Lite total rules | 22892 |
 | iOS Lite excluded files | 4 |
 
 ## Marker cleanup by category

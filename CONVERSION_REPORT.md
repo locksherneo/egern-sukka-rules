@@ -9,14 +9,14 @@ Upstream: https://ruleset.skk.moe/
 | Item | Count |
 |---|---:|
 | Generated Egern rulesets | 73 |
-| Clean source rules | 662897 |
+| Clean source rules | 663732 |
 | Removed Sukka markers | 2 |
 | Removed duplicate rules | 1 |
 | Covered domain suffixes removed | 0 |
 | Covered exact domains removed | 1 |
 | IPv4 CIDR networks compressed | 0 |
 | IPv6 CIDR networks compressed | 2 |
-| Conversion coverage | 99.9805% |
+| Conversion coverage | 99.9806% |
 | no_resolve rulesets | 13 |
 | Mixed no_resolve source files | 2 |
 | Strict semantic companion files | 6 |
@@ -25,7 +25,7 @@ Upstream: https://ruleset.skk.moe/
 | Unsupported source rules | 129 |
 | Invalid source rules | 0 |
 | iOS Lite rulesets | 69 |
-| iOS Lite total rules | 22892 |
+| iOS Lite total rules | 22867 |
 | iOS Lite excluded files | 4 |
 
 ## Marker cleanup by category
@@ -74,7 +74,7 @@ in the displayed order and assign all of them the same policy:
 
 - Source: `ip/ai.conf`
   1. `ip/ai.non_ip.yaml` (domain and other non-IP rules)
-  2. `ip/ai.no_resolve.yaml` (865 rules; DNS resolution disabled)
+  2. `ip/ai.no_resolve.yaml` (853 rules; DNS resolution disabled)
   3. `ip/ai.resolve.yaml` (1 rules; normal DNS behavior)
   - Compatibility filename: `ip/ai.yaml`
 - Source: `ip/reject.conf`

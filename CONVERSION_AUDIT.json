@@ -1,7 +1,7 @@
 {
   "version": "V1.3.0",
   "stats": {
-    "source_rule_lines": 662897,
+    "source_rule_lines": 663732,
     "generated": 73,
     "deprecated": 3,
     "duplicates_removed": 1,
@@ -12,7 +12,7 @@
     "ipv6_networks_pruned": 2,
     "no_resolve_files": 13
   },
-  "conversion_coverage_percent": 99.980544,
+  "conversion_coverage_percent": 99.980568,
   "generated_by_category": {
     "domain": 9,
     "ip": 27,
@@ -105,7 +105,7 @@
         "removed": 1,
         "markers": [
           {
-            "line": 3515,
+            "line": 3517,
             "kind": "domain_marker"
           }
         ]
@@ -144,7 +144,7 @@
       "strict_non_ip": "ip/ai.non_ip.yaml",
       "strict_no_resolve": "ip/ai.no_resolve.yaml",
       "strict_resolve": "ip/ai.resolve.yaml",
-      "no_resolve_rules": 865,
+      "no_resolve_rules": 853,
       "resolve_rules": 1
     },
     {
@@ -327,7 +327,7 @@
       "ip": 27,
       "non_ip": 36
     },
-    "total_rules": 22892,
+    "total_rules": 22867,
     "max_rules_per_set": 25000,
     "excluded_files": [
       {
@@ -374,8 +374,8 @@
   "safety_guard": {
     "previous_files": 73,
     "current_files": 73,
-    "previous_source_rules": 661266,
-    "current_source_rules": 662897,
+    "previous_source_rules": 662897,
+    "current_source_rules": 663732,
     "file_drop_percent": 0.0,
     "rule_drop_percent": 0.0,
     "required_rulesets": [

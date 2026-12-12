@@ -9,14 +9,14 @@ Upstream: https://ruleset.skk.moe/
 | Item | Count |
 |---|---:|
 | Generated Egern rulesets | 73 |
-| Clean source rules | 663732 |
+| Clean source rules | 662762 |
 | Removed Sukka markers | 2 |
 | Removed duplicate rules | 1 |
 | Covered domain suffixes removed | 0 |
 | Covered exact domains removed | 1 |
 | IPv4 CIDR networks compressed | 0 |
 | IPv6 CIDR networks compressed | 2 |
-| Conversion coverage | 99.9806% |
+| Conversion coverage | 99.9805% |
 | no_resolve rulesets | 13 |
 | Mixed no_resolve source files | 2 |
 | Strict semantic companion files | 6 |
@@ -25,7 +25,7 @@ Upstream: https://ruleset.skk.moe/
 | Unsupported source rules | 129 |
 | Invalid source rules | 0 |
 | iOS Lite rulesets | 69 |
-| iOS Lite total rules | 22867 |
+| iOS Lite total rules | 22869 |
 | iOS Lite excluded files | 4 |
 
 ## Marker cleanup by category
@@ -63,7 +63,7 @@ Upstream: https://ruleset.skk.moe/
 - Previous full rulesets: 73
 - Current full rulesets: 73
 - Ruleset decrease: 0.00%
-- Source rule decrease: 0.00%
+- Source rule decrease: 0.15%
 - Manual override: False
 
 ## Mixed no_resolve semantics

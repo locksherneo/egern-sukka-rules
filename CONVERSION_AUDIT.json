@@ -1,7 +1,7 @@
 {
   "version": "V1.3.0",
   "stats": {
-    "source_rule_lines": 662550,
+    "source_rule_lines": 664221,
     "generated": 73,
     "deprecated": 3,
     "duplicates_removed": 1,
@@ -12,7 +12,7 @@
     "ipv6_networks_pruned": 2,
     "no_resolve_files": 13
   },
-  "conversion_coverage_percent": 99.980534,
+  "conversion_coverage_percent": 99.980583,
   "generated_by_category": {
     "domain": 9,
     "ip": 27,
@@ -270,20 +270,20 @@
     "non_ip/sogouinput.conf:25: PROCESS-NAME,SogouInput",
     "non_ip/sogouinput.conf:26: PROCESS-NAME,SogouTaskManager",
     "non_ip/sogouinput.conf:27: PROCESS-NAME,SogouServices",
-    "non_ip/stream.conf:394: PROCESS-NAME,com.amazon.avod.thirdpartyclient",
-    "non_ip/stream.conf:395: PROCESS-NAME,tv",
-    "non_ip/stream.conf:396: PROCESS-NAME,music",
-    "non_ip/stream.conf:397: PROCESS-NAME,com.bstar.intl",
-    "non_ip/stream.conf:398: PROCESS-NAME,com.hulu.plus",
-    "non_ip/stream.conf:399: PROCESS-NAME,com.tencent.ibg.joox",
-    "non_ip/stream.conf:400: PROCESS-NAME,com.linecorp.linetv",
-    "non_ip/stream.conf:401: PROCESS-NAME,com.netflix.mediaclient",
-    "non_ip/stream.conf:402: PROCESS-NAME,com.twgood.android",
-    "non_ip/stream.conf:403: PROCESS-NAME,tv.twitch.android.app",
-    "non_ip/stream.conf:404: PROCESS-NAME,com.viu.pad",
-    "non_ip/stream.conf:405: PROCESS-NAME,com.viu.phone",
-    "non_ip/stream.conf:406: PROCESS-NAME,com.vuclip.viu",
-    "non_ip/stream.conf:407: PROCESS-NAME,com.hktve.viutv",
+    "non_ip/stream.conf:398: PROCESS-NAME,com.amazon.avod.thirdpartyclient",
+    "non_ip/stream.conf:399: PROCESS-NAME,tv",
+    "non_ip/stream.conf:400: PROCESS-NAME,music",
+    "non_ip/stream.conf:401: PROCESS-NAME,com.bstar.intl",
+    "non_ip/stream.conf:402: PROCESS-NAME,com.hulu.plus",
+    "non_ip/stream.conf:403: PROCESS-NAME,com.tencent.ibg.joox",
+    "non_ip/stream.conf:404: PROCESS-NAME,com.linecorp.linetv",
+    "non_ip/stream.conf:405: PROCESS-NAME,com.netflix.mediaclient",
+    "non_ip/stream.conf:406: PROCESS-NAME,com.twgood.android",
+    "non_ip/stream.conf:407: PROCESS-NAME,tv.twitch.android.app",
+    "non_ip/stream.conf:408: PROCESS-NAME,com.viu.pad",
+    "non_ip/stream.conf:409: PROCESS-NAME,com.viu.phone",
+    "non_ip/stream.conf:410: PROCESS-NAME,com.vuclip.viu",
+    "non_ip/stream.conf:411: PROCESS-NAME,com.hktve.viutv",
     "non_ip/stream_biliintl.conf:17: PROCESS-NAME,com.bstar.intl",
     "non_ip/stream_hk.conf:49: PROCESS-NAME,com.viu.pad",
     "non_ip/stream_hk.conf:50: PROCESS-NAME,com.viu.phone",
@@ -291,7 +291,7 @@
     "non_ip/stream_hk.conf:52: PROCESS-NAME,com.hktve.viutv",
     "non_ip/stream_hk.conf:53: PROCESS-NAME,com.bstar.intl",
     "non_ip/stream_tw.conf:58: PROCESS-NAME,com.linecorp.linetv",
-    "non_ip/stream_us.conf:77: PROCESS-NAME,com.hulu.plus"
+    "non_ip/stream_us.conf:73: PROCESS-NAME,com.hulu.plus"
   ],
   "invalid_rules": [],
   "category_warnings": [
@@ -327,7 +327,7 @@
       "ip": 27,
       "non_ip": 36
     },
-    "total_rules": 22868,
+    "total_rules": 23159,
     "max_rules_per_set": 25000,
     "excluded_files": [
       {
@@ -374,10 +374,10 @@
   "safety_guard": {
     "previous_files": 73,
     "current_files": 73,
-    "previous_source_rules": 662762,
-    "current_source_rules": 662550,
+    "previous_source_rules": 662550,
+    "current_source_rules": 664221,
     "file_drop_percent": 0.0,
-    "rule_drop_percent": 0.031987,
+    "rule_drop_percent": 0.0,
     "required_rulesets": [
       "domain/apple_cdn.yaml",
       "domain/cdn.yaml",

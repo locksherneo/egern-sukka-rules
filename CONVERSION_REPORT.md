@@ -9,14 +9,14 @@ Upstream: https://ruleset.skk.moe/
 | Item | Count |
 |---|---:|
 | Generated Egern rulesets | 73 |
-| Clean source rules | 662550 |
+| Clean source rules | 664221 |
 | Removed Sukka markers | 2 |
 | Removed duplicate rules | 1 |
 | Covered domain suffixes removed | 0 |
 | Covered exact domains removed | 1 |
 | IPv4 CIDR networks compressed | 0 |
 | IPv6 CIDR networks compressed | 2 |
-| Conversion coverage | 99.9805% |
+| Conversion coverage | 99.9806% |
 | no_resolve rulesets | 13 |
 | Mixed no_resolve source files | 2 |
 | Strict semantic companion files | 6 |
@@ -25,7 +25,7 @@ Upstream: https://ruleset.skk.moe/
 | Unsupported source rules | 129 |
 | Invalid source rules | 0 |
 | iOS Lite rulesets | 69 |
-| iOS Lite total rules | 22868 |
+| iOS Lite total rules | 23159 |
 | iOS Lite excluded files | 4 |
 
 ## Marker cleanup by category
@@ -63,7 +63,7 @@ Upstream: https://ruleset.skk.moe/
 - Previous full rulesets: 73
 - Current full rulesets: 73
 - Ruleset decrease: 0.00%
-- Source rule decrease: 0.03%
+- Source rule decrease: 0.00%
 - Manual override: False
 
 ## Mixed no_resolve semantics
@@ -282,20 +282,20 @@ in the displayed order and assign all of them the same policy:
 - `non_ip/sogouinput.conf:25: PROCESS-NAME,SogouInput`
 - `non_ip/sogouinput.conf:26: PROCESS-NAME,SogouTaskManager`
 - `non_ip/sogouinput.conf:27: PROCESS-NAME,SogouServices`
-- `non_ip/stream.conf:394: PROCESS-NAME,com.amazon.avod.thirdpartyclient`
-- `non_ip/stream.conf:395: PROCESS-NAME,tv`
-- `non_ip/stream.conf:396: PROCESS-NAME,music`
-- `non_ip/stream.conf:397: PROCESS-NAME,com.bstar.intl`
-- `non_ip/stream.conf:398: PROCESS-NAME,com.hulu.plus`
-- `non_ip/stream.conf:399: PROCESS-NAME,com.tencent.ibg.joox`
-- `non_ip/stream.conf:400: PROCESS-NAME,com.linecorp.linetv`
-- `non_ip/stream.conf:401: PROCESS-NAME,com.netflix.mediaclient`
-- `non_ip/stream.conf:402: PROCESS-NAME,com.twgood.android`
-- `non_ip/stream.conf:403: PROCESS-NAME,tv.twitch.android.app`
-- `non_ip/stream.conf:404: PROCESS-NAME,com.viu.pad`
-- `non_ip/stream.conf:405: PROCESS-NAME,com.viu.phone`
-- `non_ip/stream.conf:406: PROCESS-NAME,com.vuclip.viu`
-- `non_ip/stream.conf:407: PROCESS-NAME,com.hktve.viutv`
+- `non_ip/stream.conf:398: PROCESS-NAME,com.amazon.avod.thirdpartyclient`
+- `non_ip/stream.conf:399: PROCESS-NAME,tv`
+- `non_ip/stream.conf:400: PROCESS-NAME,music`
+- `non_ip/stream.conf:401: PROCESS-NAME,com.bstar.intl`
+- `non_ip/stream.conf:402: PROCESS-NAME,com.hulu.plus`
+- `non_ip/stream.conf:403: PROCESS-NAME,com.tencent.ibg.joox`
+- `non_ip/stream.conf:404: PROCESS-NAME,com.linecorp.linetv`
+- `non_ip/stream.conf:405: PROCESS-NAME,com.netflix.mediaclient`
+- `non_ip/stream.conf:406: PROCESS-NAME,com.twgood.android`
+- `non_ip/stream.conf:407: PROCESS-NAME,tv.twitch.android.app`
+- `non_ip/stream.conf:408: PROCESS-NAME,com.viu.pad`
+- `non_ip/stream.conf:409: PROCESS-NAME,com.viu.phone`
+- `non_ip/stream.conf:410: PROCESS-NAME,com.vuclip.viu`
+- `non_ip/stream.conf:411: PROCESS-NAME,com.hktve.viutv`
 - `non_ip/stream_biliintl.conf:17: PROCESS-NAME,com.bstar.intl`
 - `non_ip/stream_hk.conf:49: PROCESS-NAME,com.viu.pad`
 - `non_ip/stream_hk.conf:50: PROCESS-NAME,com.viu.phone`
@@ -303,7 +303,7 @@ in the displayed order and assign all of them the same policy:
 - `non_ip/stream_hk.conf:52: PROCESS-NAME,com.hktve.viutv`
 - `non_ip/stream_hk.conf:53: PROCESS-NAME,com.bstar.intl`
 - `non_ip/stream_tw.conf:58: PROCESS-NAME,com.linecorp.linetv`
-- `non_ip/stream_us.conf:77: PROCESS-NAME,com.hulu.plus`
+- `non_ip/stream_us.conf:73: PROCESS-NAME,com.hulu.plus`
 
 ## Invalid source rules
 

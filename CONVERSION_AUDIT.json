@@ -1,7 +1,7 @@
 {
   "version": "V1.3.0",
   "stats": {
-    "source_rule_lines": 665245,
+    "source_rule_lines": 667509,
     "generated": 73,
     "deprecated": 3,
     "duplicates_removed": 1,
@@ -12,7 +12,7 @@
     "ipv6_networks_pruned": 2,
     "no_resolve_files": 13
   },
-  "conversion_coverage_percent": 99.980612,
+  "conversion_coverage_percent": 99.980678,
   "generated_by_category": {
     "domain": 9,
     "ip": 27,
@@ -327,7 +327,7 @@
       "ip": 27,
       "non_ip": 36
     },
-    "total_rules": 22865,
+    "total_rules": 22862,
     "max_rules_per_set": 25000,
     "excluded_files": [
       {
@@ -374,8 +374,8 @@
   "safety_guard": {
     "previous_files": 73,
     "current_files": 73,
-    "previous_source_rules": 664849,
-    "current_source_rules": 665245,
+    "previous_source_rules": 665245,
+    "current_source_rules": 667509,
     "file_drop_percent": 0.0,
     "rule_drop_percent": 0.0,
     "required_rulesets": [
